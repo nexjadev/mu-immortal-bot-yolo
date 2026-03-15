@@ -163,8 +163,8 @@ def save_frame(frame: np.ndarray, fmt: str = "png", jpeg_quality: int = 97) -> N
     filename = OUTPUT_DIR / timestamp_filename(ext)
 
     if ext == "png":
-        # PNG lossless: compresión 1 = archivos más grandes pero escritura más rápida
-        params = [cv2.IMWRITE_PNG_COMPRESSION, 1]
+        # PNG lossless: compresión 6 = balance óptimo entre tamaño y velocidad de escritura
+        params = [cv2.IMWRITE_PNG_COMPRESSION, 6]
     else:
         params = [cv2.IMWRITE_JPEG_QUALITY, jpeg_quality]
 

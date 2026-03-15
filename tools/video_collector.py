@@ -309,7 +309,7 @@ def smart_extract(video_path: str,
 
         if should_save:
             out_path = new_frame_path(saved_count)
-            params   = [cv2.IMWRITE_PNG_COMPRESSION, 1]
+            params   = [cv2.IMWRITE_PNG_COMPRESSION, 6]
             if cv2.imwrite(str(out_path), frame, params):
                 print(f"  [+] frame {frame_idx:>6}  →  {out_path.name}")
                 saved_count    += 1
