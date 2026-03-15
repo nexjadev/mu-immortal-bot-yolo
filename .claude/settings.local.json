@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(cmd /c \"dir /s /b D:\\\\mu-immortal-bot-yolo\" 2>&1 | grep -v \"__pycache__\" | grep -v \"\\\\.git\\\\\\\\\" | head -80)",
+      "Bash(cmd.exe /c \"dir /b D:\\\\mu-immortal-bot-yolo\")"
+    ]
+  }
+}

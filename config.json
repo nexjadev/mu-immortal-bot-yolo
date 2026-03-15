@@ -1,0 +1,36 @@
+{
+  "_version": "1.0.0",
+  "_last_updated": "2026-03-13",
+  "emulator": {
+    "_description": "Configuracion del emulador Android objetivo",
+    "window_title": "BlueStacks App Player",
+    "resolution_width": 1280,
+    "resolution_height": 720
+  },
+  "yolo": {
+    "_description": "Configuracion del modelo de deteccion YOLO",
+    "confidence_threshold": 0.8,
+    "model_path": "models/best.pt"
+  },
+  "action": {
+    "_description": "Configuracion de temporizado para acciones del bot",
+    "cooldown_min_seconds": 0.5,
+    "cooldown_max_seconds": 2.0
+  },
+  "logging": {
+    "_description": "Configuracion del sistema de logs",
+    "log_dir": "logs",
+    "level": "INFO"
+  },
+  "capture": {
+    "_description": "Configuración de calidad para data_collector.py",
+    "save_format": "png",
+    "_save_format_note": "png = lossless (recomendado para entrenamiento) | jpg = archivos más pequeños",
+    "jpeg_quality": 97,
+    "_jpeg_quality_note": "Solo aplica si save_format es jpg. Rango: 0-100"
+  },
+  "kill_switch": {
+    "_description": "Tecla maestra para detención de emergencia del bot",
+    "key": "F10"
+  }
+}
